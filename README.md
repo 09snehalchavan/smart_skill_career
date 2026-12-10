@@ -149,11 +149,11 @@ Assessment pages are accessed through the assessment flow from the application.
 - Add progress visualizations and richer learning-progress tracking.
 - Improve accessibility and add responsive UI checks across devices.
 
-## Author
+## Author 
 
 **Snehal Kuber Chavan**
 
-- GitHub: [snehalchavan09]([https://github.com/snehalchavan09](https://github.com/09snehalchavan/))
+- GitHub: [snehalchavan09]([https://github.com/snehalchavan09]https://github.com/09snehalchavan/)
 - LinkedIn: [snehalchavan09](https://www.linkedin.com/in/snehalchavan09/)
 - Portfolio: [snehalkc.netlify.app](https://snehalkc.netlify.app/)
 
