@@ -153,7 +153,7 @@ Assessment pages are accessed through the assessment flow from the application.
 
 **Snehal Kuber Chavan**
 
-- GitHub: [snehalchavan09]([https://github.com/snehalchavan09])
+- GitHub: [snehalchavan09](https://github.com/snehalchavan09)
 - LinkedIn: [snehalchavan09](https://www.linkedin.com/in/snehalchavan09/)
 - Portfolio: [snehalkc.netlify.app](https://snehalkc.netlify.app/)
 
