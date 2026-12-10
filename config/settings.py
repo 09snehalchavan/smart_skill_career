@@ -25,8 +25,17 @@ SECRET_KEY = 'django-insecure-yea-)#-(dqo5+kmh!=y8-z%s4eiatp&_+0v%)04pz0zb*py5_$
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+# ALLOWED_HOSTS = []
 
+ALLOWED_HOSTS = [
+    "smart-skill-career.onrender.com",
+    "localhost",
+    "127.0.0.1",
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://smart-skill-career.onrender.com",
+]
 
 # Application definition
 
